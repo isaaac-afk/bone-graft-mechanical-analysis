@@ -1,0 +1,9 @@
+material,category,elastic_modulus_GPa,ultimate_strength_MPa,strain_to_failure_pct,test_mode,source
+Cortical bone,bone,17.0,135,2.5,tensile/bending,"Perez-Pevida 2016 (BMRI); Morgan 2018; bone review PMC6053074"
+Trabecular bone,bone,0.5,8,5.0,compression,"bone review PMC6053074 (E 10-3000 MPa, strength 0.1-30 MPa); Morgan 2018"
+PLA (bulk),polymer,3.5,50,4.0,tensile,"PCL review PMC6854079; Tailoring 3DP PLA/PCL (RG 389815718)"
+PCL (bulk),polymer,0.35,34,120.0,tensile,"PCL review PMC6854079 (E 330-360 MPa, UTS 25-43 MPa)"
+PCL/HA scaffold,composite,0.20,4,8.0,compression,"PubMed 24425377 (80/20 PCL-HA: 3.7 MPa, 61 MPa); ScienceDirect S2214993721000737 (177-316 MPa)"
+Hydroxyapatite (dense),ceramic,95.0,50,0.5,flexural,"Ti-HAp review ScienceDirect S100503021830286X; implant literature (dense HA E 80-110 GPa)"
+PLA/HA nanocomposite,composite,5.0,55,3.0,tensile,"PLA nanocomposite Springer s10853-023-08149-4 (nHA raises PLA modulus)"
+Ti-6Al-4V,metal,110.0,950,12.0,tensile,"Perez-Pevida 2016 (BMRI, 110 GPa); Ti-6Al-4V standard UTS ~900-1000 MPa"
