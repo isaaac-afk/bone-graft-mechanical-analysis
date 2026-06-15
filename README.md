@@ -4,7 +4,7 @@ A structure–property analysis comparing **natural bone** with common **bone-gr
 materials** on the three properties that decide whether a graft behaves like bone: **stiffness**
 (elastic modulus), **strength**, and **toughness**. Built in Python / pandas / matplotlib.
 
-> **Author:** Isaac Glenu — Systems Design Engineering (Biomedical), University of Waterloo
+> **Author:** Isaac Glenu — Biomedical Engineering, University of Waterloo
 
 ---
 
